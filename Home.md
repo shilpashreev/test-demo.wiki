@@ -27,6 +27,31 @@ The full, interactive report for the **last completed CI workflow run** is avail
 
 ---
 
+# 🚀 Automated Test Report: Status and History
+
+The **Playwright Test Dashboard** is the single source of truth for our E2E testing status. It is updated on every push to the `main` branch.
+
+---
+
+## 📈 Consolidated Test Dashboard
+
+The link below leads to a dashboard showing:
+1.  **Current Run Status** (Total, Passed, Failed).
+2.  **Comparison** of Passed Tests between the current and last run.
+3.  A **Historical Trend Chart** of pass/fail counts.
+4.  A **Detailed History Table** of the last 15 runs (with links to the corresponding GitHub Actions logs).
+
+### **[View Full Historical Test Dashboard 📊](https://shilpashreev.github.io/test-demo/)**
+
+---
+
+## 🔗 Accessing Detailed Artifacts
+
+To view the *full interactive* Playwright report (with step-by-step logs and screenshots) for any specific run in the history table:
+
+1.  Click the **Run Date/Time** in the dashboard's history table. This opens the GitHub Actions run log.
+2.  Scroll to the bottom of the log page and download the **`github-pages`** artifact (a zipped folder).
+
 ## 🔗 Previous Runs
 
 To access a previous report (e.g., from a week ago), please navigate to the **Actions** tab, select the desired workflow run, and download the report artifact from the summary page.
